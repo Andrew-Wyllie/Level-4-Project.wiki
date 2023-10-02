@@ -27,3 +27,22 @@ I’ll find a good data set to use
 I’ll find out if Spotify have any useful APIs regarding genre
 I’ll find tools to get the spectrograms of songs
 I’ll work through a tutorial on cats vs dogs CNN to help understand it
+
+
+## 25th Sep 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Minutes**
+
+-	Spectrograms are my best starting point once I have a complete dataset
+-	Spotify policies around AI training and that I could try to contact someone at Spotify but there’s a low chance of them getting back to me and letting me use it
+-	To solve my compatibility issues I should set up a new virtual environment
+-	I should set-up and add to my dissertation as I go so that when I write it up I have less work to do
+
+
+**What I’ll get done this week**
+-	Contact someone at Spotify to ask for access to their dataset
+-	Remake my virtual environment so I can run the cats and dogs tutorial
+-	Set up the dissertation so I can add to it when I need to
+
