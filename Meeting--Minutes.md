@@ -50,6 +50,12 @@ Present: Andrew Wyllie, Chris McCaig
 
 Present: Andrew Wyllie, Chris McCaig
 
+**Work Accomplished**
+
+- I found a very detailed dataset on Kaggle with matching spectrograms so I didn’t try contacting anyone at Spotify
+- I set up another virtual environment using PyTorch instead of TesnorFlow
+- I also followed and completed the cats vs. dogs tutorial
+
 **Minutes**
 
 - The data set I found is good to use with the spectrograms with each song, however I need to read through the data to understand all of it along with finding if the length of all the songs is all the same 
@@ -63,15 +69,20 @@ Present: Andrew Wyllie, Chris McCaig
 - I will find out the length of all the spectrograms
 - I'll do some reading on Neural Networks to help understand the models 
 - I'll try using the RESNET model to start on working through a binary classification of Classical vs Metal
-- I also want to make sure my Github is set up properly so i can add to the dissertation from now
+- I also want to make sure my Github is set up properly so I can add to the dissertation from now
 
 ## 9th Oct 2023
 
 Present: Andrew Wyllie, Chris McCaig
 
+**Work Accomplished**
+
+- ...........................................
+
 **Minutes**
+
 - Predictions becoming the same isn't caused by overfitting I could try a higher number of epochs
-- You said I can use the stlinux servers just find out which have GPUs
+- You said I can use the stlinux servers to find out which have GPUs
 - I could try another 2 genres as metal and classical might have similar spectrograms
 - I should try running the model in steps of 5 epochs and save the predictions and weights in a file to find the best
 - Once I have a working model I should change the output from 2 to 10 and try on all genres
@@ -88,6 +99,12 @@ Present: Andrew Wyllie, Chris McCaig
 
 Present: Andrew Wyllie, Chris McCaig
 
+**Work Accomplished**
+
+- I've set up a results file to start comparing Epochs of models and different layers
+- I tried running my current model up to 20 but my laptop is struggling 
+- I couldn't figure out how to connect to the stlinux servers but I think that will help with the volume of work
+
 **Minutes**
 
 - The data might be compressed meaning that convolution won't work but I should still run it with multiple genres
@@ -98,9 +115,30 @@ Present: Andrew Wyllie, Chris McCaig
 
 - I'll start using 5 genres instead of 2 and I'll run the current models on the larger dataset
 - I'll use the F1 scores as well as loss and accuracy outputs.
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
 ##  30th Oct 2023
 
 Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
 
 **Minutes**
 
@@ -114,3 +152,54 @@ This week I'll give up on convolution
 
 - I'll have f-scores outputting with a confusion matrix
 - I'll test a 3-way binary classification
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
