@@ -203,3 +203,326 @@ Present: Andrew Wyllie, Chris McCaig
 **What i'll get done this week**
 
 -
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
+
+
+##  23th Oct 2023
+
+Present: Andrew Wyllie, Chris McCaig
+
+**Work Accomplished**
+
+- 
+
+**What we discussed**
+
+-
+
+**What i'll get done this week**
+
+-
